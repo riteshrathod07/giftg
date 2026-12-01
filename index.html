@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#160d2b">
+    <meta name="description" content="A magical birthday universe created especially for Jeevika.">
+    <title>Jeevika's World | Chapter 18</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="stars-background"></div>
+    <div id="confetti-container"></div>
+
+    <header class="top-bar">
+        <div class="brand">✦ JEEVIKA'S WORLD</div>
+        <div class="chapter">CHAPTER XVIII</div>
+    </header>
+
+    <main>
+
+        <!-- INTRO SCREEN -->
+        <section id="intro-screen" class="screen active">
+            <div class="intro-content">
+                <div class="eyebrow">A LITTLE UNIVERSE OF OUR LOVE</div>
+                <div class="moon">☾</div>
+                <h1>Welcome to<br><span>Jeevika's World</span></h1>
+                <p class="intro-description">
+                    JAANU I WILLL ALWAYS LOVE YOU WITH SAME INTENSITY
+                    
+                </p>
+                <p class="intro-special">And today, my girl turns 18.</p>
+                <button id="start-button" class="main-button">
+                    ENTER OUR WORLD <span>✧</span>
+                </button>
+                <div class="bottom-note">MADE WITH INFINITE LOVE ♡</div>
+            </div>
+        </section>
+
+        <!-- GAME SCREEN -->
+        <section id="game-screen" class="screen">
+            <div class="game-heading">
+                <div class="eyebrow">YOUR LITTLE ADVENTURE BEGINS</div>
+                <h2>Collect your <span>18 stars</span></h2>
+                <p>Every star holds a little piece of love. Find them all!</p>
+            </div>
+
+            <div class="progress-area">
+                <div class="progress-info">
+                    <span>LOVE COLLECTED</span>
+                    <span id="star-count">0 / 18</span>
+                </div>
+                <div class="progress-track">
+                    <div id="progress-fill"></div>
+                </div>
+            </div>
+
+            <div id="star-field" class="star-field" aria-label="Collect all 18 stars">
+            </div>
+
+            <div class="game-hint">
+                ✧ Tap the glowing stars to collect them ✧
+            </div>
+        </section>
+
+        <!-- CELEBRATION SCREEN -->
+        <section id="celebration-screen" class="screen">
+            <div class="celebration-content">
+                <div class="eyebrow">RITYAAA HAS A SPECIAL MESSAGE FOR YOU</div>
+                <div class="celebration-crown">♕</div>
+                <h1>Look at you,<br><span>PRINCESSSSS.</span></h1>
+                <p class="celebration-description">
+                    You collected all 18 stars.
+                    But honestly, you have always been the brightest one of our life.
+                </p>
+
+                <div class="cake-container">
+                    <div class="cake-candles">
+                        <div class="candle"><span class="flame"></span></div>
+                        <div class="candle"><span class="flame"></span></div>
+                    </div>
+                    <div class="cake-top"></div>
+                    <div class="cake-middle"></div>
+                    <div class="cake-bottom"></div>
+                    <div class="cake-plate"></div>
+                </div>
+
+                <p class="cake-instruction">Make a wish and blow out your candles ✨</p>
+
+                <button id="blow-button" class="main-button">
+                    BLOW THE CANDLES ♡
+                </button>
+
+                <div id="wish-message" class="hidden">
+                    <h2>Happy 18th Birthday!</h2>
+                    <p>Your next chapter starts now. Make it magical and achieve everythingg. ♡</p>
+                    <button id="letter-button" class="main-button">
+                        OPEN YOUR SPECIAL LETTER ✉
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- LOVE LETTER SCREEN -->
+        <section id="letter-screen" class="screen">
+            <div class="letter-card">
+                <div class="letter-decoration">✧ ♡ ✧</div>
+                <div class="eyebrow">A MESSAGE FROM THE HEART</div>
+                <h1>Dear <span>Jeevika,</span></h1>
+
+                <div class="letter-body">
+                    <p>
+                        Eighteen.so babyyy i promise i will make you feel special
+                        everydayyy.
+        
+                    </p>
+
+                    <p>
+                        I hope you never forget how special you are kyun ki tu hai hi inni pyali yall.
+                        I hope you always find reasons to smile, courage
+                        to chase your dreams, and magic in the smallest
+                        moments of life fir hum pahaad wale ghar bhi toh jaa payege.
+                    </p>
+
+                    <p>
+                        May this new chapter bring you adventures you
+                        will remember forever, happiness beyond your
+                        imagination, and a thousand reasons to feel loved.
+                    </p>
+
+                    <p>
+                        The world is lucky to have you in it.
+                        Never stop being the wonderful person you are.
+                    </p>
+
+                    <p class="letter-ending">
+                        Happy 18th Birthday, Jeevika. ♡
+                    </p>
+                </div>
+
+                <div class="letter-signature">
+                    Forever cheering for you,<br>
+                    <span>Your biggest admirer, RITYAAA ♡</span>
+                </div>
+
+                <div class="letter-decoration">✦ ✦ ✦</div>
+
+                <button id="final-button" class="main-button">
+                    ONE LAST SURPRISE ✨
+                </button>
+            </div>
+        </section>
+
+        <!-- FINAL SCREEN -->
+        <section id="final-screen" class="screen">
+            <div class="final-content">
+                <div class="final-stars">✦ ✧ ★ ✧ ✦</div>
+                <div class="eyebrow">AND THE STORY CONTINUES...</div>
+                <h1>18 looks<br><span>beautiful on you.</span></h1>
+                <p>
+                    This is your universe, your story, your time.
+                    Go out there and make every second count.
+                </p>
+                <div class="final-wish">May your world always sparkle. ♡</div>
+                <div class="final-signature">HAPPY BIRTHDAY, JEEVIKA</div>
+
+                <button id="replay-button" class="main-button">
+                    RELIVE THE MAGIC ↻
+                </button>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <span>JEEVIKA'S WORLD</span>
+        <span>MADE WITH LOVE ♡</span>
+    </footer>
+
+    <script src="game.js"></script>
+</body>
+</html>
